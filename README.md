@@ -3,8 +3,9 @@
 Explore the BL1 multi-gym in 3D as you assemble, disassemble or move it. Follow 17 animated steps, isolate numbered parts and trace the cable through all 11 pulley positions.
 
 ## Open the viewer
+[https://armesh.github.io/inspire-bl1-assembly-guide/](https://armesh.github.io/inspire-bl1-assembly-guide/)
 
-Use the GitHub Pages link in the repository’s About section if available. For offline use, open [index.html](index.html) on GitHub, select **Download raw file**, then open the downloaded file in a browser. Everything is embedded in that file.
+For offline use, open [index.html](index.html) on GitHub, select **Download raw file**, then open the downloaded file in a browser. Everything is embedded in that file.
 
 ## Assembly and safety
 
